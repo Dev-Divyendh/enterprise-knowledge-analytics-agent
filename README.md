@@ -109,6 +109,15 @@ LLM-based intent classifier.
 
 ## Retrieval evaluation
 
+### Newer golden question set
+
+The newer golden set contains 100 questions, including 25 unsupported cases for
+abstention testing. It was prepared after the frozen v0.2 benchmark. The scores
+in the table below and under [Grounded RAG controls](#grounded-rag-controls) were
+measured on the frozen v0.2 set.
+
+### Frozen v0.2 benchmark
+
 The frozen v0.2 policy dataset contains 18 cases:
 
 - 14 answerable questions.
@@ -138,14 +147,14 @@ The RAG path:
 6. Requires structured model output.
 7. Converts model-selected evidence ranks into application-controlled citations.
 
-The frozen deterministic evaluation measured:
+The frozen 18-case v0.2 evaluation measured:
 
 - Supported-answer rate: `1.0000`.
 - Unsupported abstention rate: `1.0000`.
 - Citation hit rate: `0.9286`.
 - Complete citation recall: `0.8571`.
 
-These results apply only to the small synthetic evaluation corpus.
+These results describe the frozen v0.2 synthetic benchmark.
 
 ## Safe Text-to-SQL controls
 
@@ -622,7 +631,7 @@ Selected measured results:
 - Six synthetic policy documents.
 - 35 structure-aware chunks.
 - 35 normalized embeddings.
-- 18 frozen policy evaluation cases.
+- 18 frozen policy evaluation cases in the v0.2 benchmark.
 - 114 synthetic analytics rows.
 - `$28,500.00` total synthetic expenses.
 - 96 passing project tests.
